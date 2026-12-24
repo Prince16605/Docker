@@ -1,4 +1,4 @@
-# Docker Learning Notes & Hands-on Guide
+# Docker Notes & Hands-on Guide
 
 A beginner-friendly Docker learning repository covering container
 fundamentals, images, Dockerfiles, Docker Hub, container networking,
